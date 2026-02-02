@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">RegistroApp</string>
+
+    <string-array name="recovery_questions">
+        <item>Seleccione una pregunta</item>
+        <item>¿Cuál es el nombre de tu primera mascota?</item>
+        <item>¿En qué ciudad naciste?</item>
+        <item>¿Cuál es tu comida favorita?</item>
+        <item>¿Cómo se llamaba tu mejor amigo de la infancia?</item>
+        <item>¿Cuál es tu película favorita?</item>
+    </string-array>
+</resources>
